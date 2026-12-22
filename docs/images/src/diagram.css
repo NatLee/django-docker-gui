@@ -1,4 +1,4 @@
-/* Look of the diagrams in this README: the palette and parts of the Dev Dock family diagrams
+/* Look of the diagrams in docs/how-it-works.md: the palette and parts of the Dev Dock family diagrams
    (dev-dock-manager grew out of this project). `#dark` in the URL switches to the dark theme. */
 :root {
   --bg: #ffffff; --bg2: #f6f8fa; --ink: #1f2328; --muted: #59636e; --line: #d1d9e0; --card: #ffffff;
